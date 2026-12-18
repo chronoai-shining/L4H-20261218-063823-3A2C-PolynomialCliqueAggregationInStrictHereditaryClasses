@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "85f701d60ab6c8296f5a005c11ee48d4f95ad180c9832f1cc7a492d2521e4f51",
       "source": {
-        "revision": "1709ac1cd9b3e184a2bbb21f0244f65b853662f5",
+        "revision": "3c0b1e561836d96e1b0bef62a49b7d0ea87cf2c8",
         "path": "README.md",
-        "sha256": "b54bea8fd31cf1c7c4ee24f53ab3416ec6c9b506d35a83b82e225b69576e377d",
+        "sha256": "21630f79da334f56bdfc96005e4fdd8f43e04026aa5d62bcc9ddb54f8695a7bd",
         "authors": [
           "Romain Bourneuf",
           "Alex Crane",

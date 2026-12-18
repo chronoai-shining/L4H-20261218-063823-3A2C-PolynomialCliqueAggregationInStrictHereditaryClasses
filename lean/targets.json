@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261218-063823-3A2C-PolynomialCliqueAggregationInStrictHereditaryClasses",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "85f701d60ab6c8296f5a005c11ee48d4f95ad180c9832f1cc7a492d2521e4f51",
+      "source": {
+        "revision": "1709ac1cd9b3e184a2bbb21f0244f65b853662f5",
+        "path": "README.md",
+        "sha256": "b54bea8fd31cf1c7c4ee24f53ab3416ec6c9b506d35a83b82e225b69576e377d",
+        "authors": [
+          "Romain Bourneuf",
+          "Alex Crane",
+          "Dylan McKellips",
+          "Blair D. Sullivan",
+          "Stéphan Thomassé"
+        ],
+        "locator": "arXiv:2612.27179v1, Conjecture 2 and the preceding paragraph, printed p. 2 (PDF p. 3). Definition 1 and the definition of strict hereditary classes, printed p. 1 (PDF p. 2).",
+        "prior_credit": "Bourneuf, Crane, McKellips, Sullivan and Thomassé pose Conjecture 2. Definition 1 credits Alon, Basu, Jain, Kaplan, Łącki and Sullivan for clique aggregation. In the cited version, Theorem 4 establishes the bipartite analogue, and Theorem 11 gives a quasi-polynomial bound for all strict hereditary graph classes."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every strict hereditary class of finite simple graphs is polynomially aggregating. That is, for every such class $\\mathcal C$ and every real $\\varepsilon>0$, there exist a positive integer $A$ and a nonnegative integer $d$ such that every $n$-vertex graph in $\\mathcal C$ has an $\\varepsilon$-aggregator of size at most $A(n+1)^d$.\n\nEquivalently, for every finite simple graph $H$ and every real $\\varepsilon>0$, there are such $A$ and $d$ that work for every $n$-vertex finite simple graph with no induced subgraph isomorphic to $H$.",
+          "title": "Polynomial Clique Aggregation in Strict Hereditary Graph Classes",
+          "value": "The formalization states the uniform polynomial bound for a single dense family covering every clique, including how the bound may depend on the excluded graph and the density error."
+        },
+        "zh": {
+          "statement": "每个有限简单图的真遗传类都具有多项式规模的团聚合。具体而言，对每个这样的图类 $\\mathcal C$ 和每个实数 $\\varepsilon>0$，存在正整数 $A$ 和非负整数 $d$，使得 $\\mathcal C$ 中每个有 $n$ 个顶点的图都存在一个大小至多为 $A(n+1)^d$ 的 $\\varepsilon$-聚合族。\n\n等价地，对每个有限简单图 $H$ 和每个实数 $\\varepsilon>0$，都存在这样的 $A$ 和 $d$，使得这个上界对每个没有与 $H$ 同构的诱导子图且有 $n$ 个顶点的有限简单图都成立。",
+          "title": "真遗传图类的多项式规模团聚合",
+          "value": "这个形式化明确了统一的多项式上界可以依赖禁用的诱导子图和密度误差，并要求用同一个满足密度条件的有限族覆盖所有团。"
+        }
+      }
+    }
+  }
 }

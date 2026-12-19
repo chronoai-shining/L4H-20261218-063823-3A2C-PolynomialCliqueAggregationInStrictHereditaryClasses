@@ -1,0 +1,7 @@
+# Clique aggregation after sparse edge deletion
+
+Let $G$ be a spanning subgraph of $H$. Suppose that on each vertex subset $X$ the deletion removes at most $D|X|$ edges. For any $\varepsilon>0$, an $\varepsilon/2$-aggregator of $H$ with $B$ containers gives an $\varepsilon$-aggregator of $G$ with at most $B+\sum_{i<L}\binom ni$ containers, where $L=\lceil4D/\varepsilon\rceil+1$. For a container with $s\ge L$ vertices, the density slack is $\frac{\varepsilon}{2}\binom{s}{2}\ge Ds$. For a smaller container, add each clique it contains as a separate container. Every clique of $G$ is also a clique of $H$.
+
+The loss condition holds if the deleted-edge graph has maximum degree at most $2D$. The degree sum in any induced subgraph bounds its edge count by $D|X|$. The polynomial conclusion applies uniformly for fixed $D$ and $\varepsilon$ to any class with polynomial clique aggregation. This is a closure result for the exact density predicate in Conjecture 2. The conjecture for arbitrary strict hereditary classes remains open. [Bourneuf et al., Conjecture 2](https://arxiv.org/pdf/2612.27179v1#page=3)
+
+Replay with Lean 4.35.0 and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. Run `lean --trust=0 -DwarningAsError=true SparseEdgeDeletion.lean` with the pinned Mathlib environment on `LEAN_PATH`. Codex developed the proof. The new Lean code and explanation are available under CC BY 4.0. [License](https://creativecommons.org/licenses/by/4.0/)
